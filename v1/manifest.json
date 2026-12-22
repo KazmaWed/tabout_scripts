@@ -1,0 +1,20 @@
+{
+  "scripts": {
+    "www.facebook.com": {
+      "path": "scripts/www.facebook.com.js",
+      "sha256": "42b06cf7a4b485ba7a8f58f4c4deb33073c8346b596e1d2b0c8e7c1bebcbaf81"
+    },
+    "www.instagram.com": {
+      "path": "scripts/www.instagram.com.js",
+      "sha256": "804c32f4886f890577d61b08d0923320cc322cb8517597881ded82ee8e7e34b2"
+    },
+    "www.threads.com": {
+      "path": "scripts/www.threads.com.js",
+      "sha256": "7195f240274e88e9755296411602b322d2be58acfbc77ab0d9dd7ab24b4678d0"
+    },
+    "x.com": {
+      "path": "scripts/x.com.js",
+      "sha256": "1c8b513d849f99a9d859c1263af976ee2e2baebc2e46db251e3fe7c96e493503"
+    }
+  }
+}
